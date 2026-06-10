@@ -1,12 +1,67 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KINE LIFE</title>
-    <link rel="stylesheet" href="style.css"> 
+    <title>KINE LIFE | Fisioterapia Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-   <h1>KINE LIFE</h1>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">KINE <span>LIFE</span></div>
+            
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="#inicio" class="nav-item">Inicio</a></li>
+                <li><a href="#servicios" class="nav-item">Servicios</a></li>
+                <li><a href="#contacto" class="nav-item">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="main-title">KINE LIFE</h1>
+            <p class="hero-subtitle">Tu cuerpo en movimiento, tu vida en equilibrio.</p>
+            <div class="cta-container">
+                <a href="https://wa.me/+591 64053416" class="btn-whatsapp" target="_blank">
+                    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" width="20">
+                    AGENDAR TURNO
+                </a>
+            </div>
+        </div>
+        <div class="bg-shape"></div>
+    </section>
+
+    <section id="servicios" class="servicios">
+        <h2 class="section-title">Nuestras Especialidades</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h3>Rehabilitación</h3>
+                <p>Recuperación post-operatoria y lesiones crónicas con tecnología de vanguardia.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🧘</div>
+                <h3>Posturología</h3>
+                <p>Análisis biomecánico para corregir vicios posturales y eliminar dolores.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🏃</div>
+                <h3>Kine Deportiva</h3>
+                <p>Especialistas en retorno al campo y optimización del rendimiento atlético.</p>
+            </div>
+        </div>
+    </section>
+
 </body>
 </html>
